@@ -1,0 +1,6 @@
+{
+  "name": "MyDay",
+  "description": "Offline-first daily habit, streak, and academics manager for BEU B.Tech students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

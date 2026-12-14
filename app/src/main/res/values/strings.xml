@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MyDay</string>
+    <string name="widget_small_label">MyDay Streak</string>
+    <string name="widget_small_desc">Current streak count aur flame status</string>
+    <string name="widget_medium_label">MyDay Today</string>
+    <string name="widget_medium_desc">Streak, aaj ka progress aur pending tasks tap-to-complete</string>
+    <string name="widget_schedule_label">MyDay Classes</string>
+    <string name="widget_schedule_desc">Aaj ki agli 3 classes ka schedule</string>
+    <string name="share_to_myday_label">Share to MyDay</string>
+    <string name="whatsapp_listener_label">MyDay WhatsApp Inbox</string>
+</resources>
